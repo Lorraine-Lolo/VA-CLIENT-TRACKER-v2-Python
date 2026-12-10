@@ -1,6 +1,6 @@
 # VA-CLIENT-TRACKER-v2-Python
 
-**CSE111 Final Project | Grade: 100/100 - Excellent Work**
+**CSE111 Final Project | Grade: 100/100 
 
 A Python app to help Virtual Assistants track clients, tasks, and billable hours.
 
