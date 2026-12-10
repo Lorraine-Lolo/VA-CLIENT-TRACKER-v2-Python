@@ -1,0 +1,4 @@
+task_id,client_id,description,hours,status
+500, 123, Reply to emails, 3, done
+600, 456, Make calls, 8, done
+700, 789, Schedule appointments, 5, done
