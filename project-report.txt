@@ -1,0 +1,17 @@
+            Time Spent
+   Date       (hours)   Description of Work
+----------  ----------  -------------------------
+2021-12-03      2.5     Wrote two program functions and two test functions
+2021-12-03      .5      Watched video on 
+=============Example====================
+
+I did Project Milestone for week 6 early in week 5
+2026-11-27       7.0     Wrote code for va_tracker.py - read clients, read tasks, calculate_billable_amount, main
+2026-11-27       1.0     Wrote test functions in test_va_tracker.py and ran pytest - 3 passed, ran va_tracker.py - 375.0 correct
+2026-11-27       1.0     Watched VA training videos - General Virtual Assistant Training and VA Practice Tasks (Calendar, Research, Travel)
+                         understand real VA work.
+
+Now I am doing the Final Project early in week 6 instead of week 7
+2026-12-03       0.30    Reviewed week 6 code and started week 7 work on va_tracker.py
+2026-12-03       7.5     Fixed va_tracker.py so every test has 2 calls plus 2 asserts, I fixed test_calculate_billable_amount for client 1, 2, and 3 and I added test_read_dictionary and it uses 2 calls.
+    I ran pytest and got 4 passed even though sometimes I had to code and debug because it asn't bringing what I wanted.
